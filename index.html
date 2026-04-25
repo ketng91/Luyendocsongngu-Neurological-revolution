@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 26px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Luyendocsongngu/#">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    LUYỆN ĐỌC DỊCH - Neurological revolution
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Contemporary civilization is standing on the precipice of a profound neurological revolution, driven by the rapid commercialisation of Brain-Computer Interfaces (BCIs).</div>
+    <div class="vi">(Nền văn minh hiện đại đang đứng trên bờ vực của một cuộc cách mạng thần kinh sâu sắc, được thúc đẩy bởi sự thương mại hóa nhanh chóng của giao diện não – máy tính (BCI).)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Utilizing highly sensitive sensors, these cutting-edge devices can seamlessly translate electrical brain activity into actionable digital commands with astonishing precision.</div>
+    <div class="vi">(Sử dụng các cảm biến có độ nhạy cao, những thiết bị tiên tiến này có thể chuyển đổi liền mạch hoạt động điện của não thành các lệnh kỹ thuật số có thể thực thi với độ chính xác đáng kinh ngạc.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">While initially restricted to the sterile environments of advanced medical research for restoring mobility to paralyzed patients, the advent of affordable wearable headsets has recently democratised access to this transformative technology.</div>
+    <div class="vi">(Ban đầu chỉ giới hạn trong môi trường nghiên cứu y học tiên tiến vô trùng để phục hồi khả năng vận động cho bệnh nhân liệt, sự xuất hiện của các thiết bị đeo có giá phải chăng gần đây đã dân chủ hóa việc tiếp cận công nghệ mang tính đột phá này.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Consequently, what was once the exclusive domain of specialist neurosurgeons can now be purchased by an average consumer online.</div>
+    <div class="vi">(Hệ quả là những gì từng là lĩnh vực độc quyền của các bác sĩ phẫu thuật thần kinh giờ đây có thể được người tiêu dùng bình thường mua trực tuyến.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">The fundamental mechanics enabling this cognitive translation rely on electroencephalography (EEG) and machine learning.</div>
+    <div class="vi">(Cơ chế nền tảng cho phép quá trình chuyển đổi nhận thức này dựa vào điện não đồ (EEG) và học máy.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Within this sophisticated architecture, sensors capture raw neural frequencies, while deep-learning algorithms attempt to decode the underlying intentions.</div>
+    <div class="vi">(Trong cấu trúc phức tạp này, các cảm biến thu nhận các tần số thần kinh thô, trong khi các thuật toán học sâu cố gắng giải mã ý định tiềm ẩn.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Through continuous calibration, the software refines its predictive models, learning to interpret neural patterns so accurately that it frequently anticipates user actions before conscious thought occurs.</div>
+    <div class="vi">(Thông qua việc hiệu chỉnh liên tục, phần mềm tinh chỉnh các mô hình dự đoán, học cách diễn giải các mẫu thần kinh chính xác đến mức thường xuyên dự đoán hành động của người dùng trước khi ý thức hình thành.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Although pioneering medical professionals and accessibility advocates fervently champion the therapeutic potential of BCIs, the commercial applications remain profoundly alarming.</div>
+    <div class="vi">(Mặc dù các chuyên gia y tế tiên phong và những người ủng hộ khả năng tiếp cận nhiệt tình ủng hộ tiềm năng trị liệu của BCI, các ứng dụng thương mại vẫn gây lo ngại sâu sắc.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">The societal ramifications of consumer-grade neurotechnology extend far beyond mere privacy erosion.</div>
+    <div class="vi">(Những hệ quả xã hội của công nghệ thần kinh dành cho người tiêu dùng vượt xa việc xói mòn quyền riêng tư đơn thuần.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Corporate landscapes have already witnessed pilot programs deployed by aggressive tech conglomerates utilizing EEG headbands to constantly monitor employee concentration and penalize cognitive fatigue.</div>
+    <div class="vi">(Môi trường doanh nghiệp đã chứng kiến các chương trình thử nghiệm do các tập đoàn công nghệ triển khai, sử dụng băng đeo EEG để liên tục theo dõi mức độ tập trung của nhân viên và trừng phạt sự mệt mỏi nhận thức.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Furthermore, within the unregulated data brokerage industry, BCIs threaten to commodify our most intimate thoughts by harvesting subconscious reactions to political or commercial stimuli.</div>
+    <div class="vi">(Hơn nữa, trong ngành môi giới dữ liệu chưa được kiểm soát, BCI đe dọa thương mại hóa những suy nghĩ riêng tư nhất bằng cách thu thập phản ứng tiềm thức trước các kích thích chính trị hoặc thương mại.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Cybercriminals could potentially intercept these unencrypted neural transmissions to extract sensitive personal data, such as banking PINs, directly from a user's mind, thereby undermining the fundamental concept of cognitive liberty.</div>
+    <div class="vi">(Tội phạm mạng có thể chặn các tín hiệu thần kinh không được mã hóa để trích xuất dữ liệu cá nhân nhạy cảm, như mã PIN ngân hàng, trực tiếp từ tâm trí người dùng, qua đó làm suy yếu khái niệm cốt lõi về tự do nhận thức.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Addressing this imminent neuro-epidemic necessitates a comprehensively multifaceted strategy.</div>
+    <div class="vi">(Việc giải quyết “dịch bệnh thần kinh” sắp xảy ra này đòi hỏi một chiến lược toàn diện và đa chiều.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Lawmakers are struggling to formulate constitutional amendments enshrining "neurorights," though the intangible nature of human thought often complicates legal definitions.</div>
+    <div class="vi">(Các nhà lập pháp đang gặp khó khăn trong việc xây dựng các sửa đổi hiến pháp nhằm bảo vệ “quyền thần kinh”, do bản chất vô hình của suy nghĩ khiến việc định nghĩa pháp lý trở nên phức tạp.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Concurrently, cybersecurity firms are engaged in a perpetual arms race, urgently engineering quantum-resistant encryption to shield neural data from unauthorized extraction.</div>
+    <div class="vi">(Đồng thời, các công ty an ninh mạng đang tham gia vào một cuộc chạy đua không hồi kết, khẩn trương phát triển các phương pháp mã hóa chống lượng tử để bảo vệ dữ liệu thần kinh khỏi việc bị khai thác trái phép.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">However, as neural decoding technology evolves, so too do its invasive capabilities.</div>
+    <div class="vi">(Tuy nhiên, khi công nghệ giải mã thần kinh phát triển, khả năng xâm phạm của nó cũng gia tăng.)</div>
+  </div>
+
+  <div class="pair" onclick="toggleVI(this)">
+    <div class="en">Ultimately, fostering critical neuro-awareness among the public—educating individuals to safeguard their mental privacy—remains our most formidable defence against cognitive exploitation.</div>
+    <div class="vi">(Cuối cùng, việc nâng cao nhận thức thần kinh phản biện trong cộng đồng—giáo dục mọi người bảo vệ quyền riêng tư tinh thần—vẫn là tuyến phòng thủ mạnh mẽ nhất chống lại sự khai thác nhận thức.)</div>
+  </div>
+
+</div>
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = 0.9;
+  speechSynthesis.speak(utter);
+}
+
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let interval;
+
+function autoPlay() {
+  const pairs = document.querySelectorAll('.pair');
+  index = 0;
+
+  speechSynthesis.cancel();
+
+  interval = setInterval(() => {
+    if (index >= pairs.length) {
+      clearInterval(interval);
+      return;
+    }
+
+    const text = pairs[index].querySelector('.en').innerText;
+    speak(text);
+
+    index++;
+  }, 3500);
+}
+
+function stopAuto() {
+  clearInterval(interval);
+  speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
